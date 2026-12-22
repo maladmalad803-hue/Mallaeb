@@ -1,5 +1,6 @@
 <html>
-<html lang="en" dir="rtl">
+[MALAEB_index_connected.html](https://github.com/user-attachments/files/36732402/MALAEB_index_connected.html)
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -117,5 +118,4 @@ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelect
 $('#closeModal').onclick=()=>$('#detailModal').classList.remove('show');$('#detailModal').onclick=e=>{if(e.target.id==='detailModal')$('#detailModal').classList.remove('show')};
 loadMatches();timer=setInterval(loadMatches,60000);
 </script>
-</body>
-</html>
+</body></html>
