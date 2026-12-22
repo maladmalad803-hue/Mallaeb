@@ -1,5 +1,3 @@
-[MALAEB_index_connected.html](https://github.com/user-attachments/files/36731058/MALAEB_index_connected.html)
-<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
