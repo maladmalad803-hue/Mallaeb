@@ -1,10 +1,15 @@
-[mallaeb.html](https://github.com/user-attachments/files/36721667/mallaeb.html)
+[MALAEB_index_connected.html](https://github.com/user-attachments/files/36731058/MALAEB_index_connected.html)
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08111f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="description" content="مَلاعِب — تابع نتائج ومواعيد وتشكيلات كرة القدم في مكان واحد.">
+<meta property="og:title" content="MALAEB | مَلاعِب">
+<meta property="og:description" content="نتائج مباشرة ومواعيد المباريات وتفاصيل الفرق.">
 <title>ملاعب | متابعة كرة القدم</title>
 <style>
 :root{--bg:#08111f;--panel:#101d30;--panel2:#14243a;--line:#24364e;--text:#f3f7fb;--muted:#9aacc2;--green:#35d07f;--gold:#ffc857;--red:#ff6678}
@@ -15,7 +20,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;ma
 .toolbar{display:grid;grid-template-columns:1fr auto auto;gap:10px;margin:18px 0}.search{position:relative}.search input,.toolbar input,.toolbar select,.api-box input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);outline:none}.search input:focus,.api-box input:focus{border-color:var(--green)}
 .tabs{display:flex;gap:8px;overflow:auto;padding-bottom:8px;margin-bottom:14px}.tab{white-space:nowrap;padding:10px 17px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--muted)}.tab.active{background:#1b493d;border-color:#287d5c;color:#8ff0b9}
 .section-head{display:flex;justify-content:space-between;align-items:center;margin:18px 0 12px}.section-head h3{margin:0;font-size:18px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.match{background:linear-gradient(145deg,var(--panel),#0e1a2b);border:1px solid var(--line);border-radius:17px;padding:16px;transition:.2s}.match:hover{border-color:#3b8066;transform:translateY(-2px)}.match-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;margin-bottom:16px}.live{color:#ff7b89;font-weight:bold}.teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:8px}.team{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}.team img{width:38px;height:38px;object-fit:contain}.team b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.score{font-size:24px;font-weight:bold;direction:ltr}.score small{font-size:13px;color:var(--muted);font-weight:normal}.match-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;margin-top:14px;color:var(--muted);font-size:12px}.details{border:0;background:transparent;color:#83e8b1;font-weight:bold}
-.empty,.notice{background:var(--panel);border:1px dashed var(--line);border-radius:16px;padding:25px;text-align:center;color:var(--muted);line-height:1.8}.notice{margin-top:15px;text-align:right;border-style:solid}.notice strong{color:var(--gold)}.api-box{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px;margin-top:22px}.api-row{display:grid;grid-template-columns:1fr auto;gap:9px;margin-top:10px}.api-box h3{margin:0 0 6px}.api-box p{color:var(--muted);font-size:12px;line-height:1.7}.status{font-size:12px;color:var(--muted);margin-top:9px}.modal{position:fixed;inset:0;background:#020813d9;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.modal-card{width:min(680px,100%);max-height:85vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:transparent;border:0;color:var(--text);font-size:25px}.lineup{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lineup-col{background:var(--panel2);padding:13px;border-radius:12px}.lineup-col h4{margin:0 0 10px}.player{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.footer{text-align:center;color:#71849b;font-size:12px;padding:25px 0}
+.empty,.notice{background:var(--panel);border:1px dashed var(--line);border-radius:16px;padding:25px;text-align:center;color:var(--muted);line-height:1.8}.notice{margin-top:15px;text-align:right;border-style:solid}.notice strong{color:var(--gold)}.api-box{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px;margin-top:22px}.api-row{display:grid;grid-template-columns:1fr auto;gap:9px;margin-top:10px}.api-box h3{margin:0 0 6px}.api-box p{color:var(--muted);font-size:12px;line-height:1.7}.status{font-size:12px;color:var(--muted);margin:12px 0}.modal{position:fixed;inset:0;background:#020813d9;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.modal-card{width:min(680px,100%);max-height:85vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:transparent;border:0;color:var(--text);font-size:25px}.lineup{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lineup-col{background:var(--panel2);padding:13px;border-radius:12px}.lineup-col h4{margin:0 0 10px}.player{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.footer{text-align:center;color:#71849b;font-size:12px;padding:25px 0}
 @media(max-width:700px){.wrap{padding:14px}.hero{padding:18px}.hero h2{font-size:21px}.hero .ball{font-size:44px}.grid{grid-template-columns:1fr}.toolbar{grid-template-columns:1fr 1fr}.search{grid-column:1/-1}.header-actions .btn{padding:9px}.lineup{grid-template-columns:1fr}}
 </style>
 </head>
@@ -23,7 +28,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;ma
 <div class="wrap">
 <header>
  <div class="brand"><div class="logo">⚽</div><div><h1>مَلاعِب</h1><p>كل كرة القدم في مكان واحد</p></div></div>
- <div class="header-actions"><button class="btn" id="refreshBtn">↻ تحديث</button><button class="btn primary" onclick="document.getElementById('apiPanel').scrollIntoView({behavior:'smooth'})">ربط البيانات</button></div>
+ <div class="header-actions"><button class="btn" id="shareBtn">↗ مشاركة</button><button class="btn" id="installBtn" hidden>＋ تثبيت</button><button class="btn" id="refreshBtn">↻ تحديث</button></div>
 </header>
 <section class="hero"><div><h2>عِش أجواء المباراة لحظة بلحظة</h2><p>نتائج مباشرة، جدول المباريات، تفاصيل الفرق والتشكيلات.<br>تابع فريقك المفضل أينما كنت.</p></div><div class="ball">⚽</div></section>
 <div class="toolbar">
@@ -35,31 +40,30 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;ma
  <button class="tab active" data-mode="all">الكل</button><button class="tab" data-mode="live">مباشر الآن</button><button class="tab" data-mode="upcoming">قادمة</button><button class="tab" data-mode="finished">منتهية</button>
 </div>
 <div class="section-head"><h3 id="listTitle">مباريات اليوم</h3><span class="muted" id="matchCount">0 مباراة</span></div>
-<div id="matches" class="grid"><div class="empty">أدخل مفتاح API لعرض المباريات الحقيقية.<br>يمكنك أيضاً تجربة الواجهة بعد ربط المصدر.</div></div>
+<div id="matches" class="grid"><div class="empty">جارٍ الاتصال بمصدر المباريات...</div></div>
 <div class="notice"><strong>تنبيه:</strong> البيانات المباشرة تعتمد على تغطية مزود الخدمة والبطولة. قد لا تتوفر التشكيلات إلا قبل المباراة بفترة قصيرة، ولا يعني غيابها وجود خطأ في التطبيق.</div>
-<section class="api-box" id="apiPanel">
- <h3>🔌 إعداد مصدر البيانات الحقيقية</h3>
- <p>هذا النموذج يستخدم API-Football من API-Sports. أنشئ حساباً في الموقع الرسمي، ثم انسخ مفتاح API وضعه هنا. المفتاح يُحفظ محلياً في هذا المتصفح فقط.</p>
- <div class="api-row"><input id="apiKey" type="password" placeholder="ألصق API key هنا" autocomplete="off"><button class="btn primary" id="saveKey">حفظ وربط</button></div>
- <div class="status" id="apiStatus">الحالة: غير متصل</div>
- <p>للتجربة الشخصية يمكن الاتصال مباشرة من المتصفح. عند نشر التطبيق للجمهور، لا تضع المفتاح داخل ملف HTML؛ استخدم خادماً وسيطاً لحمايته ومنع استهلاكه من الآخرين.</p>
-</section>
+<div class="status" id="apiStatus" role="status" aria-live="polite">الحالة: جارٍ الاتصال بمصدر المباريات...</div>
 <div class="footer">مَلاعِب © 2026 — واجهة أولية قابلة للتطوير</div>
 </div>
 <div class="modal" id="detailModal"><div class="modal-card"><div class="modal-head"><h3 id="modalTitle">تفاصيل المباراة</h3><button class="close" id="closeModal">×</button></div><div id="modalBody"></div></div></div>
 <script>
-const API='https://v3.football.api-sports.io';
+const API_PROXY='https://mallaeb.maladmalad803.workers.dev';
 const $=s=>document.querySelector(s);
-let key=localStorage.getItem('mal3eb_api_key')||'', fixtures=[], mode='all', timer=null;
+let fixtures=[], mode='all', timer=null;
 $('#matchDate').value=new Date().toLocaleDateString('en-CA');
-$('#apiKey').value=key;
 function statusText(s){return ({'1H':'الشوط الأول','HT':'استراحة','2H':'الشوط الثاني','ET':'وقت إضافي','P':'ركلات ترجيح','FT':'انتهت','AET':'انتهت بعد إضافي','PEN':'انتهت بركلات الترجيح','NS':'لم تبدأ','LIVE':'مباشر','延期':'مؤجلة','PST':'مؤجلة','CANC':'ألغيت','ABD':'متوقفة'})[s]||s||'—'}
 function isLive(f){return ['1H','HT','2H','ET','P','LIVE'].includes(f.fixture.status.short)}
 function isFinished(f){return ['FT','AET','PEN'].includes(f.fixture.status.short)}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function api(path){const r=await fetch(API+path,{headers:{'x-apisports-key':key}});if(!r.ok)throw Error('HTTP '+r.status);const j=await r.json();if(j.errors&&Object.keys(j.errors).length)throw Error(JSON.stringify(j.errors));return j.response||[]}
+async function api(path){
+ if(API_PROXY.includes('YOUR-WORKER')) throw Error('مصدر البيانات غير مُعدّ بعد. يجب نشر وسيط Cloudflare Worker ووضع رابطه في إعداد API_PROXY داخل index.html.');
+ const r=await fetch(API_PROXY+path,{headers:{'Accept':'application/json'}});
+ if(!r.ok)throw Error('HTTP '+r.status);
+ const j=await r.json();
+ if(j.errors&&Object.keys(j.errors).length)throw Error(JSON.stringify(j.errors));
+ return j.response||[];
+}
 async function loadMatches(){
- if(!key){$('#apiStatus').textContent='الحالة: أضف مفتاح API للاتصال.';return}
  $('#apiStatus').textContent='الحالة: جارٍ جلب المباريات...';
  $('#matches').innerHTML='<div class="empty">جارٍ تحميل البيانات...</div>';
  try{
@@ -98,10 +102,20 @@ async function details(id){
   $('#modalBody').innerHTML=html;
  }catch(e){$('#modalBody').innerHTML='<p class="muted">تعذر تحميل التفاصيل: '+esc(e.message)+'</p>'}
 }
-$('#saveKey').onclick=()=>{key=$('#apiKey').value.trim();if(!key){alert('أدخل مفتاح API أولاً');return}localStorage.setItem('mal3eb_api_key',key);loadMatches()};
-$('#refreshBtn').onclick=loadMatches;$('#searchInput').addEventListener('input',render);$('#leagueFilter').addEventListener('change',render);$('#matchDate').addEventListener('change',loadMatches);
+$('#refreshBtn').onclick=loadMatches;
+$('#shareBtn').onclick=async()=>{
+ const data={title:'MALAEB | مَلاعِب',text:'تابع كرة القدم والنتائج مع مَلاعِب',url:location.href};
+ try{if(navigator.share) await navigator.share(data); else {await navigator.clipboard.writeText(location.href); alert('تم نسخ رابط التطبيق');}}
+ catch(e){if(e.name!=='AbortError') alert('رابط التطبيق: '+location.href)}
+};
+let installPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#installBtn').hidden=false});
+$('#installBtn').onclick=async()=>{if(!installPrompt){alert('من قائمة المتصفح اختر: إضافة إلى الشاشة الرئيسية.');return;}installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#installBtn').hidden=true};
+window.addEventListener('appinstalled',()=>{$('#installBtn').hidden=true});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+$('#searchInput').addEventListener('input',render);$('#leagueFilter').addEventListener('change',render);$('#matchDate').addEventListener('change',loadMatches);
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');mode=b.dataset.mode;render()});
 $('#closeModal').onclick=()=>$('#detailModal').classList.remove('show');$('#detailModal').onclick=e=>{if(e.target.id==='detailModal')$('#detailModal').classList.remove('show')};
-if(key){loadMatches();timer=setInterval(loadMatches,60000)}
+loadMatches();timer=setInterval(loadMatches,60000);
 </script>
 </body></html>
